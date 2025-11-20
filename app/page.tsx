@@ -2,6 +2,8 @@ import Image from "next/image";
 import HeroSection from "./components/HeroSection/page";
 import Stats from "./components/Stats/page";
 import FeatureSections from "./components/Feature/page";
+import Reviews from "./components/Reviews/page";
+import GetStarted from "./components/GetStarted/page";
 
 export default function Home() {
   return (
@@ -9,6 +11,8 @@ export default function Home() {
       <HeroSection />
       <Stats />
       <FeatureSections />
+      <Reviews/> 
+      <GetStarted/>
     </main>
   );
 }

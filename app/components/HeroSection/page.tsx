@@ -1,14 +1,12 @@
 // components/HeroSection.jsx
 
-import React from 'react';
 import Image from 'next/image';
 
 const HeroSection = () => {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-10 pt-16 pb-24 flex flex-col md:flex-row items-center bg-gray-100">
+    <section className=" mx-auto px-4 sm:px-10 pt-16 pb-24 flex flex-col md:flex-row items-center bg-gray-100">
       
-      {/* Left Content Column */}
-      <div className="md:w-1/2 mb-12 md:mb-0">
+      <div className="md:w-1/2 ml-10 mb-12 md:mb-0">
         <h1 className="text-4xl sm:text-6xl font-extrabold text-gray-900 leading-tight">
           Stop Managing Chaos. Start Managing <span className="block">Your Pharmacy.</span>
         </h1>
@@ -22,9 +20,7 @@ const HeroSection = () => {
         </button>
       </div>
 
-      {/* Right Illustration Column */}
       <div className="md:w-1/2 flex justify-center md:justify-end relative">
-        {/* Placeholder for the complex illustration */}
         <div className="w-full max-w-lg h-150 flex items-center justify-center">
           <Image
             src="/images/hero/3781341.png"
